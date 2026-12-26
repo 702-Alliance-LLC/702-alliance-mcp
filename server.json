@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.702alliance/directory",
+  "title": "702 Alliance",
+  "description": "Free local business directory and community network for Las Vegas, Henderson, Summerlin, North Las Vegas, Boulder City, Blue Diamond, Mesquite, and Pahrump.",
+  "version": "1.2.0",
+  "websiteUrl": "https://702alliance.com/",
+  "repository": {
+    "url": "https://github.com/702-Alliance-LLC/702-alliance-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://702alliance.com/mcp"
+    }
+  ]
+}
